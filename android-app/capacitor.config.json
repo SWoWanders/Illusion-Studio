@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.illusionstudio",
+  "appName": "Shape Weave",
+  "webDir": "www",
+  "backgroundColor": "#EDEAE0",
+  "android": {
+    "allowMixedContent": false
+  }
+}
